@@ -22,6 +22,7 @@ hzshudian.com
 mobilegw.alipay.com
 mtl.alibaba-inc.com
 taobao.com
+tmall.hk
 # 盒马
 freshippo.com
 
