@@ -1,0 +1,110 @@
+# 京东
+360buyimg.com
+jd.com
+
+# 腾讯
+ab.qq.com
+connect.qq.com
+eas.qq.com
+dldir1v6.qq.com
+imtt.qq.com
+m.qq.com
+mail.qq.com
+map.qq.com
+qlogo.cn
+snowflake.qq.com
+rdelivery.qq.com
+weixin.qq.com
+
+# 阿里
+alicdn.com
+hzshudian.com
+mobilegw.alipay.com
+mtl.alibaba-inc.com
+taobao.com
+# 盒马
+freshippo.com
+
+# 高德
+amap.com
+
+# bilibili
+passport.bilibili.com
+
+# 网易
+httpdns.yunxinfw.com
+netease.im
+
+# 字节
+snssdk.com
+
+# 同花顺
+51ifind.cn
+
+# 东方财富
+dfcfw.com
+
+# 华硕
+asuscomm.com
+
+# 苹果
+afs.ampaeservices.com
+cdn-apple.com
+gc.apple.com
+gateway.icloud.com
+gdmf.apple.com
+gsa.apple.com
+gsa-gpk.apple.com
+gsas.apple.com
+icloud-content.com
+itunes.apple.com
+ls.apple.com
+mask.icloud.com
+mask-api.icloud.com
+metrics.icloud.com
+push.apple.com
+setup.icloud.com
+tdms.apple.com
+wps.apple.com
+
+# 微软
+activity.windows.com
+ecs.office.com
+edge.microsoft.com
+data.microsoft.com
+dds.microsoft.com
+login.live.com
+mp.microsoft.com
+update.microsoft.com
+wns.windows.com
+
+# CDN
+cdn.jsdelivr.net
+
+# 证书
+digicert.com
+
+# tvbox
+fs-im-kefu.7moor-fs1.com
+
+# syncthing
+discovery-announce-v4.syncthing.net
+discovery-lookup.syncthing.net
+
+# 1panel
+docker.1panel.live
+
+# huggingface 镜像
+hf-mirror.com
+
+# 区块链 rpc
+g.alchemy.com
+publicnode.com
+
+# tag
+tagss14.pro
+captive.apple.com
+msftconnecttest.com
+connect.rom.miui.com
+connectivitycheck.gstatic.com
+connectivitycheck.platform.hicloud.com

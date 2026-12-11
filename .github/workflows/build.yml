@@ -1,0 +1,66 @@
+name: Build rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 22 * * *" # 6:30 AM UTC+8
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "**/README.md"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout current repo
+        uses: actions/checkout@v7
+
+      - name: Checkout Loyalsoldier/domain-list-custom
+        uses: actions/checkout@v7
+        with:
+          repository: Loyalsoldier/domain-list-custom
+          path: custom
+
+      - name: Checkout v2fly/domain-list-community
+        uses: actions/checkout@v7
+        with:
+          repository: v2fly/domain-list-community
+          path: community
+
+      - name: Checkout MetaCubeX/meta-rules-converter
+        uses: actions/checkout@v7
+        with:
+          repository: MetaCubeX/meta-rules-converter
+          path: convert
+
+      - name: Checkout cokebar/gfwlist2dnsmasq
+        uses: actions/checkout@v7
+        with:
+          repository: cokebar/gfwlist2dnsmasq
+          path: gfwlist2dnsmasq
+
+      - name: Setup Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: ./custom/go.mod
+          cache-dependency-path: |
+            ./custom/go.sum
+            ./community/go.sum
+            ./convert/go.sum
+
+      - name: Build sing-box rule-sets
+        run: python3 build.py
+
+      - name: Push to sing branch
+        run: |
+          cd sing-rule
+          git init -b sing
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Released on $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+          git remote add origin "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}"
+          git push -f -u origin sing
