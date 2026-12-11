@@ -298,7 +298,7 @@ def build_geosite() -> None:
         "onedrive": f"{BM7_BASE}/OneDrive/OneDrive.list",
         "sharepoint": "https://raw.githubusercontent.com/xishang0128/rules/main/sharepoint.list",
         "private_tracker": f"{BM7_BASE}/PrivateTracker/PrivateTracker.list",
-        "trackers_all": "https://gitea.com/XIU2/TrackersListCollection/raw/branch/master/all.txt",
+        "trackers_all": "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/all.txt",
         "httpdns": f"{BM7_BASE}/BlockHttpDNS/BlockHttpDNS.list",
     }
     fetched = fetch_all_texts(urls)
